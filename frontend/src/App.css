@@ -1,0 +1,55 @@
+/* Custom styles for the GenAI Compliance Mapping app */
+.container {
+  max-width: 1400px;
+}
+
+/* Red theme customizations */
+.bg-gradient-to-br {
+  background: linear-gradient(to bottom right, #fef2f2, #ffffff);
+}
+
+/* Ensure proper spacing and typography */
+.truncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Custom scrollbar for table */
+.overflow-x-auto::-webkit-scrollbar {
+  height: 8px;
+}
+
+.overflow-x-auto::-webkit-scrollbar-track {
+  background: #fef2f2;
+}
+
+.overflow-x-auto::-webkit-scrollbar-thumb {
+  background: #dc2626;
+  border-radius: 4px;
+}
+
+.overflow-x-auto::-webkit-scrollbar-thumb:hover {
+  background: #b91c1c;
+}
+
+/* Ensure table cells don't break layout */
+.max-w-md {
+  max-width: 28rem;
+}
+
+/* Custom badge colors for similarity scores */
+.similarity-high {
+  border-color: #10b981;
+  color: #047857;
+}
+
+.similarity-medium {
+  border-color: #f59e0b;
+  color: #92400e;
+}
+
+.similarity-low {
+  border-color: #ef4444;
+  color: #dc2626;
+}

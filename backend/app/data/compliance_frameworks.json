@@ -1,0 +1,46 @@
+{
+  "controls": [
+    {
+      "framework": "ISO/IEC 27001",
+      "control_id": "A.9.1.1",
+      "title": "Access control policy",
+      "description": "Establish access control policy based on business requirements.",
+      "category": "Access Control"
+    },
+    {
+      "framework": "NIST 800-53",
+      "control_id": "AC-1",
+      "title": "Access Control Policy",
+      "description": "Develop and document access control policy and procedures.",
+      "category": "Access Control"
+    },
+    {
+      "framework": "NIST 800-53",
+      "control_id": "AC-2",
+      "title": "Account Management",
+      "description": "Manage system accounts and user access rights.",
+      "category": "Access Control"
+    },
+    {
+      "framework": "CIS Controls",
+      "control_id": "CIS-5",
+      "title": "Account Management",
+      "description": "Manage user account credentials and access rights.",
+      "category": "Access Control"
+    },
+    {
+      "framework": "SOC 2",
+      "control_id": "CC6.1",
+      "title": "Access Controls",
+      "description": "Implement logical and physical access controls.",
+      "category": "Access Control"
+    },
+    {
+      "framework": "PCI DSS",
+      "control_id": "PCI-7",
+      "title": "Restrict access to data",
+      "description": "Limit access to data by business need to know.",
+      "category": "Access Control"
+    }
+  ]
+}
