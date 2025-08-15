@@ -8,6 +8,10 @@
   background: linear-gradient(to bottom right, #fef2f2, #ffffff);
 }
 
+.dark .bg-gradient-to-br {
+  background: linear-gradient(to bottom right, #1f1f1f, #0f0f0f);
+}
+
 /* Ensure proper spacing and typography */
 .truncate {
   overflow: hidden;
@@ -24,6 +28,10 @@
   background: #fef2f2;
 }
 
+.dark .overflow-x-auto::-webkit-scrollbar-track {
+  background: #1f1f1f;
+}
+
 .overflow-x-auto::-webkit-scrollbar-thumb {
   background: #dc2626;
   border-radius: 4px;
@@ -31,6 +39,14 @@
 
 .overflow-x-auto::-webkit-scrollbar-thumb:hover {
   background: #b91c1c;
+}
+
+.dark .overflow-x-auto::-webkit-scrollbar-thumb {
+  background: #ef4444;
+}
+
+.dark .overflow-x-auto::-webkit-scrollbar-thumb:hover {
+  background: #dc2626;
 }
 
 /* Ensure table cells don't break layout */
@@ -44,12 +60,27 @@
   color: #047857;
 }
 
+.dark .similarity-high {
+  border-color: #34d399;
+  color: #10b981;
+}
+
 .similarity-medium {
   border-color: #f59e0b;
   color: #92400e;
 }
 
+.dark .similarity-medium {
+  border-color: #fbbf24;
+  color: #f59e0b;
+}
+
 .similarity-low {
   border-color: #ef4444;
   color: #dc2626;
+}
+
+.dark .similarity-low {
+  border-color: #f87171;
+  color: #ef4444;
 }
