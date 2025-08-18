@@ -25,6 +25,7 @@ def main():
         print("Warning: OpenAI API key not configured. Using dummy embeddings for testing.")
     
     embedding_service = EmbeddingService()
+    embedding_service.load_compliance_data()
     
     print(f"Loaded {len(embedding_service.controls_data)} compliance controls")
     print(f"Generated {len(embedding_service.embeddings)} embeddings")
